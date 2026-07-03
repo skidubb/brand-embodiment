@@ -1,6 +1,7 @@
 # Training outputs
 trained_model/
 training_images/
+captions/
 *.ckpt
 *.safetensors
 *.pt
